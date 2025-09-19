@@ -1,0 +1,10 @@
+a=int(input("Enter a number:\n"))
+b=int(input("Enter another number:\n"))
+sum=a+b
+sub=a-b
+div=a/b
+mul=a*b
+print("Sum=",sum)
+print("Diffrence=",sub)
+print("Multiplication=",mul)
+print("Division=",div)
