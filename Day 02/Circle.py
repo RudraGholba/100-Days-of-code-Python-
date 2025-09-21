@@ -1,0 +1,5 @@
+r=int(input("Enter radius:\n"))
+c=float(2*(22/7)*r)
+a=float((22/7)*(r**2))
+print("Area:",a)
+print("Perimeter:",c)
